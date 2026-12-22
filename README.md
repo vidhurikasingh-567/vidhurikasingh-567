@@ -1,3 +1,3 @@
-## Hi there 👋
+# Hi there 👋
 
-Create initial profile README<!--
+Welcome to my GitHub profile!
