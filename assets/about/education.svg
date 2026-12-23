@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" role="img" aria-labelledby="ae-t ae-d">
+  <title id="ae-t">Education</title>
+  <desc id="ae-d">Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech, currently enrolled. Electronics and Communication Engineering, specialisation in Artificial Intelligence.</desc>
+  <defs>
+    <linearGradient id="ae-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <radialGradient id="ae-glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#451126" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ae-rule" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="372" y2="0">
+      <stop offset="0" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="14" fill="url(#ae-bg)"/>
+  <rect width="400" height="260" rx="14" fill="url(#ae-glow)"/>
+  <rect x="0.5" y="0.5" width="399" height="259" rx="13.5" fill="none" stroke="#701A3D" stroke-opacity="0.7"/>
+
+  <text x="28" y="40" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3" fill="#C77B9B">EDUCATION</text>
+  <g transform="translate(358 36)">
+    <circle r="2.5" fill="#E5B5C7"/>
+    <ellipse rx="13" ry="4.5" fill="none" stroke="#C77B9B" stroke-opacity="0.7" transform="rotate(-20)"/>
+  </g>
+  <line x1="28" y1="56" x2="372" y2="56" stroke="url(#ae-rule)"/>
+
+  <text font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" fill="#F8F0F3">
+    <tspan x="28" y="94">Indira Gandhi Delhi Technical</tspan>
+    <tspan x="28" y="122">University for Women</tspan>
+  </text>
+  <text x="28" y="148" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#E5B5C7" fill-opacity="0.85">IGDTUW</text>
+
+  <line x1="28" y1="168" x2="372" y2="168" stroke="#701A3D" stroke-dasharray="2 4"/>
+
+  <text x="28" y="192" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.5" fill="#C77B9B">B.TECH  ·  CURRENTLY ENROLLED</text>
+  <text x="28" y="214" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F8F0F3">Electronics &amp; Communication Engineering</text>
+  <text x="28" y="236" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7">Specialisation in Artificial Intelligence</text>
+</svg>

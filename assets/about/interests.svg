@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" role="img" aria-labelledby="ai-t ai-d">
+  <title id="ai-t">Areas of Interest</title>
+  <desc id="ai-d">Artificial Intelligence (programme specialisation); Electronics and Communication (core engineering discipline); Python and SQL (technical skills); Competitive Programming (beginner, on LeetCode and Codeforces).</desc>
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <radialGradient id="ai-glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#451126" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ai-rule" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="372" y2="0">
+      <stop offset="0" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="14" fill="url(#ai-bg)"/>
+  <rect width="400" height="260" rx="14" fill="url(#ai-glow)"/>
+  <rect x="0.5" y="0.5" width="399" height="259" rx="13.5" fill="none" stroke="#701A3D" stroke-opacity="0.7"/>
+
+  <text x="28" y="40" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3" fill="#C77B9B">AREAS OF INTEREST</text>
+  <g transform="translate(358 36)">
+    <circle r="2.5" fill="#E5B5C7"/>
+    <ellipse rx="13" ry="4.5" fill="none" stroke="#C77B9B" stroke-opacity="0.7" transform="rotate(-20)"/>
+  </g>
+  <line x1="28" y1="56" x2="372" y2="56" stroke="url(#ai-rule)"/>
+
+  <g font-family="Georgia, 'Times New Roman', Times, serif" font-size="18" fill="#F8F0F3">
+    <text x="50" y="92">Artificial Intelligence</text>
+    <text x="50" y="134">Electronics &amp; Communication</text>
+    <text x="50" y="176">Python &amp; SQL</text>
+    <text x="50" y="218">Competitive Programming</text>
+  </g>
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#C77B9B">
+    <text x="50" y="108">PROGRAMME SPECIALISATION</text>
+    <text x="50" y="150">CORE ENGINEERING DISCIPLINE</text>
+    <text x="50" y="192">TECHNICAL SKILLS</text>
+    <text x="50" y="234">BEGINNER · LEETCODE, CODEFORCES</text>
+  </g>
+  <g fill="#451126" stroke="#E5B5C7" stroke-width="1.2">
+    <rect x="30" y="81" width="8" height="8" transform="rotate(45 34 85)"/>
+    <rect x="30" y="123" width="8" height="8" transform="rotate(45 34 127)"/>
+    <rect x="30" y="165" width="8" height="8" transform="rotate(45 34 169)"/>
+    <rect x="30" y="207" width="8" height="8" transform="rotate(45 34 211)"/>
+  </g>
+</svg>

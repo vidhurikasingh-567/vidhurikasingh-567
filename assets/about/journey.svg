@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="176" viewBox="0 0 800 176" role="img" aria-labelledby="aj-t aj-d">
+  <title id="aj-t">Current Journey</title>
+  <desc id="aj-d">Current journey: Studying B.Tech in ECE (AI) at IGDTUW. Practising beginner problem-solving on LeetCode and Codeforces. Documenting and sharing what I learn here on GitHub.</desc>
+  <defs>
+    <linearGradient id="aj-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <radialGradient id="aj-glow" cx="0" cy="0" r="0.9">
+      <stop offset="0" stop-color="#451126" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="176" rx="14" fill="url(#aj-bg)"/>
+  <rect width="800" height="176" rx="14" fill="url(#aj-glow)"/>
+  <rect x="0.5" y="0.5" width="799" height="175" rx="13.5" fill="none" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="28" y="40" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3" fill="#C77B9B">CURRENT JOURNEY</text>
+  <g transform="translate(730 36)">
+    <circle r="4" fill="none" stroke="#E5B5C7" opacity="0">
+      <animate attributeName="r" values="4;11" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.5" fill="#E5B5C7"/>
+    <text x="12" y="4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3" fill="#E5B5C7">NOW</text>
+  </g>
+  <line x1="36" y1="74" x2="764" y2="74" stroke="#701A3D"/>
+  <circle cx="36" cy="74" r="2.5" fill="#F8F0F3" opacity="0">
+    <animate attributeName="cx" values="36;764" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="36" cy="74" r="5" fill="#451126" stroke="#E5B5C7" stroke-width="1.2"/>
+  <text x="52" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#C77B9B">01</text>
+  <text x="28" y="110" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" fill="#F8F0F3">Studying</text>
+  <text x="28" y="134" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7">B.Tech in ECE (AI)</text>
+  <text x="28" y="152" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7" fill-opacity="0.8">at IGDTUW</text>
+  <circle cx="296" cy="74" r="5" fill="#451126" stroke="#E5B5C7" stroke-width="1.2"/>
+  <text x="312" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#C77B9B">02</text>
+  <text x="288" y="110" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" fill="#F8F0F3">Practising</text>
+  <text x="288" y="134" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7">Beginner problem-solving</text>
+  <text x="288" y="152" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7" fill-opacity="0.8">on LeetCode &amp; Codeforces</text>
+  <circle cx="556" cy="74" r="5" fill="#451126" stroke="#E5B5C7" stroke-width="1.2"/>
+  <text x="572" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#C77B9B">03</text>
+  <text x="548" y="110" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" fill="#F8F0F3">Documenting</text>
+  <text x="548" y="134" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7">Sharing what I learn</text>
+  <text x="548" y="152" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7" fill-opacity="0.8">here on GitHub</text>
+</svg>

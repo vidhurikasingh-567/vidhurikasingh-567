@@ -10,30 +10,27 @@
 
 ## ✦ About
 
-Hi, I'm **Vidhurika**, a B.Tech student in **Electronics & Communication Engineering
-with a specialisation in Artificial Intelligence** at IGDTUW.
+<h3 align="center"><i>Hi, I'm Vidhurika — exploring where electronics meets artificial intelligence.</i></h3>
 
-My coursework spans electronics, communication systems and artificial intelligence.
-I'm using this profile to document what I learn and build along the way.
+<p align="center">
+  A B.Tech student in Electronics &amp; Communication Engineering (AI) at IGDTUW,<br>
+  practising problem-solving and documenting what I learn along the way.
+</p>
 
 <br>
 
-## ✦ Education
+<!-- Two 400px cards: side by side on desktop, stacked at full size on mobile. -->
+<p align="center">
+  <img src="./assets/about/education.svg" width="400" alt="Education — Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech, currently enrolled. Electronics &amp; Communication Engineering, specialisation in Artificial Intelligence.">
+  <img src="./assets/about/interests.svg" width="400" alt="Areas of Interest — Artificial Intelligence; Electronics &amp; Communication; Python &amp; SQL; Competitive Programming (beginner).">
+</p>
 
-<table>
-  <tr>
-    <td><b>Institution</b></td>
-    <td>Indira Gandhi Delhi Technical University for Women (IGDTUW)</td>
-  </tr>
-  <tr>
-    <td><b>Programme</b></td>
-    <td>B.Tech, Electronics &amp; Communication Engineering (Artificial Intelligence)</td>
-  </tr>
-  <tr>
-    <td><b>Status</b></td>
-    <td>Currently enrolled</td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/about/journey-mobile.svg">
+    <img src="./assets/about/journey.svg" width="804" alt="Current Journey — Studying B.Tech in ECE (AI) at IGDTUW; practising beginner problem-solving on LeetCode &amp; Codeforces; documenting and sharing what I learn here on GitHub.">
+  </picture>
+</p>
 
 <br>
 
