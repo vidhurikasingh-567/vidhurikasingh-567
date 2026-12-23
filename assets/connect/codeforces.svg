@@ -3,6 +3,16 @@
   <defs>
     <linearGradient id="ccco-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#2A0E1B"/></linearGradient>
     <radialGradient id="ccco-glow" cx="0.5" cy="0.38" r="0.5"><stop offset="0" stop-color="#701A3D" stop-opacity="0.55"/><stop offset="1" stop-color="#10070C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ccco-halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.55" stop-color="#C77B9B" stop-opacity="0.32"/><stop offset="0.8" stop-color="#701A3D" stop-opacity="0.18"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></radialGradient>
+    <style>
+      .ccco-float { animation: ccco-float 5.5s ease-in-out infinite; animation-delay: -4.2s; }
+      .ccco-halo  { opacity: 0.6; animation: ccco-halo 5.5s ease-in-out infinite; animation-delay: -4.2s; }
+      .ccco-pulse { opacity: 0; stroke-dasharray: 10 90; animation: ccco-pulse 4.6s linear infinite; animation-delay: -4.2s; }
+      @keyframes ccco-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      @keyframes ccco-halo  { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.95; } }
+      @keyframes ccco-pulse { 0% { stroke-dashoffset: 10; opacity: 0; } 12% { opacity: 0.45; } 85% { opacity: 0.45; } 100% { stroke-dashoffset: -90; opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .ccco-float, .ccco-halo, .ccco-pulse { animation: none; } }
+    </style>
   </defs>
   <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="url(#ccco-bg)"/>
   <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="url(#ccco-glow)"/>
@@ -16,12 +26,16 @@
     <animate attributeName="stroke-dashoffset" values="12;-88" dur="3.4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" repeatCount="indefinite"/>
   </path>
+  <path class="ccco-pulse" d="M196 146H182L172 156V174" fill="none" stroke="#E5B5C7" stroke-width="1.2" pathLength="100"/>
   <path d="M169 22L177 14M171 14H177V20" fill="none" stroke="#C77B9B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="ccco-float">
+  <circle class="ccco-halo" cx="98" cy="80" r="64" fill="url(#ccco-halo)"/>
   <circle cx="98" cy="80" r="52" fill="none" stroke="#C77B9B" stroke-opacity="0.3" stroke-dasharray="2 5">
     <animateTransform attributeName="transform" type="rotate" from="0 98 80" to="360 98 80" dur="60s" repeatCount="indefinite"/>
   </circle>
   <circle cx="98" cy="80" r="44" fill="#190B12" stroke="#701A3D"/>
   <g transform="translate(70 52) scale(2.3333)"><path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.673 21 0 20.328 0 19.5V9c0-.828.673-1.5 1.5-1.5h3z" fill="#FFC93C"/><path d="M13.5 3c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.827 0-1.5-.672-1.5-1.5v-15c0-.828.673-1.5 1.5-1.5h3z" fill="#1E88E5"/><path d="M22.5 10.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z" fill="#E53935"/></g>
+  </g>
   <text x="98" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" fill="#F8F0F3">Codeforces</text>
   <text x="98" y="177" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#C77B9B">vidhurikasingh</text>
 </svg>

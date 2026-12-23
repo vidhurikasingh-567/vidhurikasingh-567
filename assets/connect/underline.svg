@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="10" viewBox="0 0 300 10" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="cu-line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0"><stop offset="0" stop-color="#C77B9B"/><stop offset="0.6" stop-color="#701A3D" stop-opacity="0.6"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient>
+    <radialGradient id="cu-dot"><stop offset="0" stop-color="#F8F0F3"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
+    <style>
+      .cu-glint { opacity: 0; animation: cu-glint 4.8s ease-in-out infinite; }
+      .cu-line { animation: cu-breathe 4.8s ease-in-out infinite; }
+      @keyframes cu-glint { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(250px); opacity: 0; } }
+      @keyframes cu-breathe { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .cu-glint, .cu-line { animation: none; } }
+    </style>
+  </defs>
+  <rect class="cu-line" x="0" y="4" width="300" height="2" rx="1" fill="url(#cu-line)"/>
+  <circle class="cu-glint" cx="10" cy="5" r="5" fill="url(#cu-dot)"/>
+</svg>

@@ -580,11 +580,22 @@ def build_connect(key, label_text, handle, mobile=False) -> str:
     u = "cc" + key[:2] + ("m" if mobile else "")
     size = 150 if mobile else 196
     logo = "".join(f'<path d="{d}" fill="{c}"/>' for c, d in LOGOS[key])
+    delay = n(1.4 * [b[0] for b in BADGES].index(key))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 196 196" role="img" aria-labelledby="{u}-t">
   <title id="{u}-t">{escape(label_text)} profile: {escape(handle)}</title>
   <defs>
     <linearGradient id="{u}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{MIDNIGHT}"/><stop offset="1" stop-color="#2A0E1B"/></linearGradient>
     <radialGradient id="{u}-glow" cx="0.5" cy="0.38" r="0.5"><stop offset="0" stop-color="{WINE}" stop-opacity="0.55"/><stop offset="1" stop-color="{MIDNIGHT}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="{u}-halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.55" stop-color="{ROSE}" stop-opacity="0.32"/><stop offset="0.8" stop-color="{WINE}" stop-opacity="0.18"/><stop offset="1" stop-color="{WINE}" stop-opacity="0"/></radialGradient>
+    <style>
+      .{u}-float {{ animation: {u}-float 5.5s ease-in-out infinite; animation-delay: -{delay}s; }}
+      .{u}-halo  {{ opacity: 0.6; animation: {u}-halo 5.5s ease-in-out infinite; animation-delay: -{delay}s; }}
+      .{u}-pulse {{ opacity: 0; stroke-dasharray: 10 90; animation: {u}-pulse 4.6s linear infinite; animation-delay: -{delay}s; }}
+      @keyframes {u}-float {{ 0%, 100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-4px); }} }}
+      @keyframes {u}-halo  {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 0.95; }} }}
+      @keyframes {u}-pulse {{ 0% {{ stroke-dashoffset: 10; opacity: 0; }} 12% {{ opacity: 0.45; }} 85% {{ opacity: 0.45; }} 100% {{ stroke-dashoffset: -90; opacity: 0; }} }}
+      @media (prefers-reduced-motion: reduce) {{ .{u}-float, .{u}-halo, .{u}-pulse {{ animation: none; }} }}
+    </style>
   </defs>
   <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="url(#{u}-bg)"/>
   <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="url(#{u}-glow)"/>
@@ -598,14 +609,39 @@ def build_connect(key, label_text, handle, mobile=False) -> str:
     <animate attributeName="stroke-dashoffset" values="12;-88" dur="3.4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" repeatCount="indefinite"/>
   </path>
+  <path class="{u}-pulse" d="M196 146H182L172 156V174" fill="none" stroke="{PALE}" stroke-width="1.2" pathLength="100"/>
   <path d="M169 22L177 14M171 14H177V20" fill="none" stroke="{ROSE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="{u}-float">
+  <circle class="{u}-halo" cx="98" cy="80" r="64" fill="url(#{u}-halo)"/>
   <circle cx="98" cy="80" r="52" fill="none" stroke="{ROSE}" stroke-opacity="0.3" stroke-dasharray="2 5">
     <animateTransform attributeName="transform" type="rotate" from="0 98 80" to="360 98 80" dur="60s" repeatCount="indefinite"/>
   </circle>
   <circle cx="98" cy="80" r="44" fill="{WINE_DARK}" stroke="{WINE}"/>
   <g transform="translate(70 52) scale(2.3333)">{logo}</g>
+  </g>
   <text x="98" y="158" text-anchor="middle" font-family="{SERIF}" font-size="21" fill="{IVORY}">{escape(label_text)}</text>
   <text x="98" y="177" text-anchor="middle" font-family="{MONO}" font-size="10.5" fill="{ROSE}">{escape(handle)}</text>
+</svg>
+'''
+
+
+def build_connect_underline() -> str:
+    """A thin rose rule for under the Connect heading, with a slow travelling glint.
+    The rule itself is static; only the glint moves (and it is hidden when motion is reduced)."""
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="300" height="10" viewBox="0 0 300 10" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="cu-line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0"><stop offset="0" stop-color="{ROSE}"/><stop offset="0.6" stop-color="{WINE}" stop-opacity="0.6"/><stop offset="1" stop-color="{WINE}" stop-opacity="0"/></linearGradient>
+    <radialGradient id="cu-dot"><stop offset="0" stop-color="{IVORY}"/><stop offset="1" stop-color="{ROSE}" stop-opacity="0"/></radialGradient>
+    <style>
+      .cu-glint {{ opacity: 0; animation: cu-glint 4.8s ease-in-out infinite; }}
+      .cu-line {{ animation: cu-breathe 4.8s ease-in-out infinite; }}
+      @keyframes cu-glint {{ 0% {{ transform: translateX(0); opacity: 0; }} 15% {{ opacity: 1; }} 80% {{ opacity: 1; }} 100% {{ transform: translateX(250px); opacity: 0; }} }}
+      @keyframes cu-breathe {{ 0%, 100% {{ opacity: 0.75; }} 50% {{ opacity: 1; }} }}
+      @media (prefers-reduced-motion: reduce) {{ .cu-glint, .cu-line {{ animation: none; }} }}
+    </style>
+  </defs>
+  <rect class="cu-line" x="0" y="4" width="300" height="2" rx="1" fill="url(#cu-line)"/>
+  <circle class="cu-glint" cx="10" cy="5" r="5" fill="url(#cu-dot)"/>
 </svg>
 '''
 
@@ -748,6 +784,7 @@ def main() -> None:
     for key, lab, handle in BADGES:
         outputs[f"assets/connect/{key}.svg"] = build_connect(key, lab, handle)
         outputs[f"assets/connect/{key}-mobile.svg"] = build_connect(key, lab, handle, mobile=True)
+    outputs["assets/connect/underline.svg"] = build_connect_underline()
     for path, svg in outputs.items():
         p = ROOT / path
         p.parent.mkdir(parents=True, exist_ok=True)

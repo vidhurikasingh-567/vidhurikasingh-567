@@ -74,6 +74,8 @@
 
 ## ✦ Connect With Me
 
+<img src="./assets/connect/underline.svg" width="300" alt="">
+
 I'm a beginner in competitive programming, practising problem-solving on LeetCode and Codeforces.
 
 <!-- Four large profile cards: four across on desktop; smaller copies on phones fit two per row. -->
