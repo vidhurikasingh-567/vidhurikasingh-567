@@ -113,15 +113,18 @@ def pulse(d: str, begin: float, dur: float = 3.2, width: float = 1.6) -> str:
 
 
 def build_hero() -> str:
-    ty = Typer(dur=6.4, loop=False)
+    ty = Typer(dur=7.2, loop=False)
     prompt_cw = 0.6 * 14 + 1.6
-    cmd, t1 = ty.line("whoami", 80 + 2 * prompt_cw, 122, 14, MONO, PALE, 0.35, 0.08, cw=prompt_cw)
-    name, t2 = ty.line("Vidhurika Singh", 76, 208, 78, SERIF, "url(#vh-name)", t1 + 0.3, 0.085, metric="78px Georgia")
-    role, t3 = ty.line("B.Tech Student  ·  Electronics & Communication Engineering (AI)", 80, 280, 21, SANS, PALE,
-                       t2 + 0.35, 0.022, metric="21px 'Segoe UI'")
-    inst_cw = 0.6 * 12 + 2
-    inst, t4 = ty.line("INDIRA GANDHI DELHI TECHNICAL UNIVERSITY FOR WOMEN · IGDTUW", 80, 312, 12, MONO, ROSE,
-                       t3 + 0.2, 0.016, cw=inst_cw, attrs=' fill-opacity="0.9"')
+    cmd, t1 = ty.line("whoami", 80 + 2 * prompt_cw, 114, 14, MONO, PALE, 0.35, 0.08, cw=prompt_cw)
+    name, t2 = ty.line("Vidhurika Singh", 76, 200, 78, SERIF, "url(#vh-name)", t1 + 0.3, 0.085, metric="78px Georgia")
+    role1, t3 = ty.line("B.Tech in Electronics and Communication Engineering", 80, 262, 19, SANS, PALE,
+                        t2 + 0.35, 0.022, metric="19px 'Segoe UI'")
+    role2, t3 = ty.line("with specialization in Artificial Intelligence", 80, 288, 19, SANS, PALE,
+                        t3 + 0.1, 0.022, metric="19px 'Segoe UI'")
+    role = role1 + "\n  " + role2
+    inst_cw = 0.6 * 12 + 1.2
+    inst, t4 = ty.line("INDIRA GANDHI DELHI TECHNICAL UNIVERSITY FOR WOMEN (IGDTUW) · 2026–2030", 80, 316, 12, MONO, ROSE,
+                       t3 + 0.2, 0.014, cw=inst_cw, attrs=' fill-opacity="0.9"')
     ul0, ul1 = ty.kt(t2 + 0.05), ty.kt(t2 + 0.9)
 
     # PCB traces around the chip (centre 895,190; body 830..960)
@@ -159,7 +162,7 @@ def build_hero() -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="vh-title vh-desc">
   <title id="vh-title">Vidhurika Singh</title>
-  <desc id="vh-desc">Vidhurika Singh. B.Tech Student, Electronics and Communication Engineering (AI), Indira Gandhi Delhi Technical University for Women. Burgundy banner with a microchip, PCB traces, a neural network and an oscilloscope waveform.</desc>
+  <desc id="vh-desc">Vidhurika Singh. B.Tech in Electronics and Communication Engineering with specialization in Artificial Intelligence, Indira Gandhi Delhi Technical University for Women (IGDTUW), 2026–2030. Burgundy banner with a microchip, PCB traces, a neural network and an oscilloscope waveform.</desc>
   <defs>
     <linearGradient id="vh-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="{MIDNIGHT}"/><stop offset="0.55" stop-color="{WINE_DARK}"/><stop offset="1" stop-color="#2A0E1B"/>
@@ -202,7 +205,7 @@ def build_hero() -> str:
     <mask id="vh-grid-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420">
       <rect width="1200" height="420" fill="url(#vh-fade)"/>
     </mask>
-    <filter id="vh-glow-f" filterUnits="userSpaceOnUse" x="40" y="206" width="640" height="60">
+    <filter id="vh-glow-f" filterUnits="userSpaceOnUse" x="40" y="196" width="640" height="60">
       <feGaussianBlur stdDeviation="5" result="vh-b"/><feMerge><feMergeNode in="vh-b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <filter id="vh-dot-f" x="-200%" y="-200%" width="500%" height="500%">
@@ -249,10 +252,10 @@ def build_hero() -> str:
   <text x="1100" y="96" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{PALE}" fill-opacity="0.6">σ(x)</text>
 
   <!-- identity (typed) -->
-  <text x="80" y="122" font-family="{MONO}" font-size="14" fill="{ROSE}">$</text>
+  <text x="80" y="114" font-family="{MONO}" font-size="14" fill="{ROSE}">$</text>
   {cmd}
   {name}
-  <path d="M80 236H{n(80 + 562)}" stroke="url(#vh-line)" stroke-width="2.2" stroke-linecap="round" fill="none" filter="url(#vh-glow-f)" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">
+  <path d="M80 226H{n(80 + 562)}" stroke="url(#vh-line)" stroke-width="2.2" stroke-linecap="round" fill="none" filter="url(#vh-glow-f)" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">
     <animate attributeName="stroke-dashoffset" values="100;100;0;0" keyTimes="0;{ul0:.4f};{ul1:.4f};1" dur="{n(ty.dur)}s" fill="freeze"/>
   </path>
   {role}
@@ -277,7 +280,7 @@ def build_hero() -> str:
 def terminal(uid, w, h, title, body) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="{uid}-t {uid}-d">
   <title id="{uid}-t">About Vidhurika</title>
-  <desc id="{uid}-d">Hi, I'm Vidhurika, exploring where electronics meets artificial intelligence. A B.Tech student in Electronics and Communication Engineering (AI) at IGDTUW, practising problem-solving and documenting what I learn along the way. Interests: artificial intelligence, ECE, Python, SQL, beginner competitive programming.</desc>
+  <desc id="{uid}-d">Hi, I'm Vidhurika, exploring where electronics meets artificial intelligence. A B.Tech student in Electronics and Communication Engineering with specialization in Artificial Intelligence at IGDTUW (2026–2030), practising problem-solving and documenting what I learn along the way. Academic interests: electronics and communication engineering, artificial intelligence, communication systems. Currently learning: Python, SQL, data structures.</desc>
   <defs>
     <linearGradient id="{uid}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{MIDNIGHT}"/><stop offset="1" stop-color="{WINE_DARK}"/></linearGradient>
     <radialGradient id="{uid}-gl" cx="1" cy="1" r="0.8"><stop offset="0" stop-color="{BURGUNDY}" stop-opacity="0.6"/><stop offset="1" stop-color="{MIDNIGHT}" stop-opacity="0"/></radialGradient>
@@ -297,30 +300,33 @@ def terminal(uid, w, h, title, body) -> str:
 
 
 def build_intro(mobile: bool) -> str:
-    ty = Typer(dur=20, loop=True)
+    ty = Typer(dur=22, loop=True)
     out = []
     if not mobile:
-        w, h, x = 800, 322, 28
+        w, h, x = 800, 388, 28
         cmd_size, cmd_cw = 14, 8.4
         hooks = [("Hi, I'm Vidhurika — exploring where electronics", 116), ("meets artificial intelligence.", 148)]
         hook_metric, hook_size = "italic 24px Georgia", 24
-        body = [("A B.Tech student in Electronics & Communication Engineering (AI) at IGDTUW,", 186),
-                ("practising problem-solving and documenting what I learn along the way.", 208)]
+        body = [("A B.Tech student at IGDTUW (2026–2030), practising problem-solving", 186),
+                ("and documenting what I learn along the way.", 208)]
         body_metric, body_size = "15px 'Segoe UI'", 15
-        y_cmd1, y_cmd2, y_last = 74, 248, 300
-        listing = [("artificial-intelligence/  ece/  python/  sql/  beginner-competitive-programming/", 272)]
+        y_cmd1, y_last = 74, 364
+        commands = [("ls interests/", 248, [("electronics-and-communication-engineering/  artificial-intelligence/  communication-systems/", 272)]),
+                    ("ls learning/", 306, [("python/  sql/  data-structures/", 330)])]
         list_size = 13
         title = "vidhurika@github: ~/about"
     else:
-        w, h, x = 400, 400, 24
+        w, h, x = 400, 430, 24
         cmd_size, cmd_cw = 13, 7.8
         hooks = [("Hi, I'm Vidhurika — exploring", 108), ("where electronics meets", 136), ("artificial intelligence.", 164)]
         hook_metric, hook_size = "italic 21px Georgia", 21
-        body = [("A B.Tech student in Electronics &", 198), ("Communication Engineering (AI) at IGDTUW,", 219),
-                ("practising problem-solving and documenting", 240), ("what I learn along the way.", 261)]
+        body = [("A B.Tech student at IGDTUW (2026–2030),", 198), ("practising problem-solving and documenting", 219),
+                ("what I learn along the way.", 240)]
         body_metric, body_size = "14px 'Segoe UI'", 14
-        y_cmd1, y_cmd2, y_last = 70, 298, 372
-        listing = [("artificial-intelligence/  ece/  python/", 320), ("sql/  beginner-competitive-programming/", 340)]
+        y_cmd1, y_last = 70, 406
+        commands = [("ls interests/", 276, [("electronics-and-communication-engineering/", 298),
+                                            ("artificial-intelligence/  communication-systems/", 316)]),
+                    ("ls learning/", 350, [("python/  sql/  data-structures/", 372)])]
         list_size = 12
         title = "~/about"
 
@@ -339,13 +345,14 @@ def build_intro(mobile: bool) -> str:
     for text, y in body:
         s, t = ty.line(text, x, y, body_size, SANS, PALE, t + 0.1, 0.014, metric=body_metric)
         out.append(s)
-    t += 0.4
-    prompt(y_cmd2)
-    s, t = ty.line("ls interests/", px, y_cmd2, cmd_size, MONO, PALE, t, 0.07, cw=cmd_cw)
-    out.append(s)
-    t += 0.3
-    for text, y in listing:
-        out.append(ty.block(text, x, y, list_size, MONO, ROSE, t))
+    for cmd, y_cmd, listing in commands:
+        t += 0.4
+        prompt(y_cmd)
+        s, t = ty.line(cmd, px, y_cmd, cmd_size, MONO, PALE, t, 0.07, cw=cmd_cw)
+        out.append(s)
+        t += 0.3
+        for text, y in listing:
+            out.append(ty.block(text, x, y, list_size, MONO, ROSE, t))
     prompt(y_last)
     ty.park(t + 0.3, px - cmd_cw * 0.6, y_last, cmd_size)
     out.append(ty.cursor())
@@ -354,18 +361,18 @@ def build_intro(mobile: bool) -> str:
 
 # ------------------------------------------------------------------------ cards
 
-def card(uid, kicker, icon, body, desc) -> str:
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" role="img" aria-labelledby="{uid}-t {uid}-d">
-  <title id="{uid}-t">{escape(kicker.title())}</title>
+def card(uid, kicker, icon, body, desc, h=260, title=None) -> str:
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{h}" viewBox="0 0 400 {h}" role="img" aria-labelledby="{uid}-t {uid}-d">
+  <title id="{uid}-t">{escape(title or kicker.title())}</title>
   <desc id="{uid}-d">{escape(desc)}</desc>
   <defs>
     <linearGradient id="{uid}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{MIDNIGHT}"/><stop offset="1" stop-color="{WINE_DARK}"/></linearGradient>
     <radialGradient id="{uid}-glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="{BURGUNDY}" stop-opacity="0.75"/><stop offset="1" stop-color="{MIDNIGHT}" stop-opacity="0"/></radialGradient>
     <linearGradient id="{uid}-rule" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="372" y2="0"><stop offset="0" stop-color="{ROSE}"/><stop offset="1" stop-color="{WINE}" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect width="400" height="260" rx="14" fill="url(#{uid}-bg)"/>
-  <rect width="400" height="260" rx="14" fill="url(#{uid}-glow)"/>
-  <rect x="0.5" y="0.5" width="399" height="259" rx="13.5" fill="none" stroke="{WINE}" stroke-opacity="0.7"/>
+  <rect width="400" height="{h}" rx="14" fill="url(#{uid}-bg)"/>
+  <rect width="400" height="{h}" rx="14" fill="url(#{uid}-glow)"/>
+  <rect x="0.5" y="0.5" width="399" height="{h-1}" rx="13.5" fill="none" stroke="{WINE}" stroke-opacity="0.7"/>
   <text x="28" y="40" font-family="{MONO}" font-size="11" letter-spacing="3" fill="{ROSE}">{escape(kicker)}</text>
   {icon}
   <line x1="28" y1="56" x2="372" y2="56" stroke="url(#{uid}-rule)"/>
@@ -382,63 +389,136 @@ def item(y, text, size=16):
     return f'  {diamond(34, y - size * 0.32)}\n  <text x="50" y="{y}" font-family="{SERIF}" font-size="{size}" fill="{IVORY}">{escape(text)}</text>'
 
 
-def label(x, y, text, opacity=0.85):
-    return f'  <text x="{x}" y="{y}" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="{ROSE}" fill-opacity="{opacity}">{escape(text)}</text>'
+def label(x, y, text, opacity=0.85, anchor="start", size=10, spacing=1.5):
+    return (f'  <text x="{x}" y="{y}" text-anchor="{anchor}" font-family="{MONO}" font-size="{size}" letter-spacing="{spacing}" '
+            f'fill="{ROSE}" fill-opacity="{opacity}">{escape(text)}</text>')
+
+
+def build_education() -> str:
+    pill = (f'<rect x="232.5" y="26.5" width="140" height="20" rx="10" fill="{BURGUNDY}" fill-opacity="0.5" stroke="{ROSE}" stroke-opacity="0.6"/>'
+            f'<circle cx="245" cy="36.5" r="3" fill="{PALE}"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>'
+            f'<text x="309" y="40" text-anchor="middle" font-family="{MONO}" font-size="9.5" letter-spacing="1.2" fill="{PALE}">CURRENTLY ENROLLED</text>')
+    x0, step, ty_ = 44, 78, 234
+    years = [2026, 2027, 2028, 2029, 2030]
+    xs = [x0 + i * step for i in range(5)]
+    nodes = ""
+    for i, (x, yr) in enumerate(zip(xs, years)):
+        if i == 0:
+            nodes += f'<circle cx="{x}" cy="{ty_}" r="5" fill="{PALE}"/>'
+        elif i == 4:
+            nodes += f'<circle cx="{x}" cy="{ty_}" r="6.5" fill="{BURGUNDY}" stroke="{PALE}" stroke-width="1.5"/><circle cx="{x}" cy="{ty_}" r="2.2" fill="{PALE}"/>'
+        else:
+            nodes += f'<circle cx="{x}" cy="{ty_}" r="3" fill="{MIDNIGHT}" stroke="{ROSE}" stroke-width="1.2"/>'
+        weight = f'fill="{IVORY}"' if i in (0, 4) else f'fill="{ROSE}" fill-opacity="0.8"'
+        nodes += f'<text x="{x}" y="{ty_ + 22}" text-anchor="middle" font-family="{MONO}" font-size="10.5" {weight}>{yr}</text>'
+    cap_x = xs[-1]
+    cap = (f'<g fill="{PALE}"><path d="M{cap_x} 205l13 5-13 5-13-5z"/><path d="M{cap_x-7} 213v5q7 4 14 0v-5l-7 2.6z" fill-opacity="0.85"/></g>'
+           f'<path d="M{cap_x+11} 210.8v7" stroke="{PALE}" stroke-width="1.1"/><circle cx="{cap_x+11}" cy="218.5" r="1.4" fill="{PALE}"/>')
+    track = (f'<line x1="{xs[0]}" y1="{ty_}" x2="{xs[-1]}" y2="{ty_}" stroke="{WINE}" stroke-width="2"/>'
+             f'<line x1="{xs[0]}" y1="{ty_}" x2="{xs[-1]}" y2="{ty_}" stroke="url(#aed-track)" stroke-width="2"/>'
+             f'<circle cx="{xs[0]}" cy="{ty_}" r="2.5" fill="{IVORY}" opacity="0">'
+             f'<animate attributeName="cx" values="{xs[0]};{xs[-1]}" dur="4.5s" repeatCount="indefinite"/>'
+             '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4.5s" repeatCount="indefinite"/></circle>')
+    body = "\n".join([
+        f'  <defs><linearGradient id="aed-track" gradientUnits="userSpaceOnUse" x1="{xs[0]}" y1="0" x2="{xs[-1]}" y2="0">'
+        f'<stop offset="0" stop-color="{PALE}"/><stop offset="1" stop-color="{ROSE}" stop-opacity="0.5"/></linearGradient></defs>',
+        f'  <text font-family="{SERIF}" font-size="20" fill="{IVORY}"><tspan x="28" y="90">Indira Gandhi Delhi Technical</tspan><tspan x="28" y="114">University for Women (IGDTUW)</tspan></text>',
+        f'  <text x="28" y="144" font-family="{SANS}" font-size="13" font-weight="600" fill="{IVORY}">B.Tech in Electronics and Communication Engineering</text>',
+        f'  <text x="28" y="162" font-family="{SANS}" font-size="13" fill="{PALE}">with specialization in Artificial Intelligence</text>',
+        f'  <line x1="28" y1="182" x2="372" y2="182" stroke="{WINE}" stroke-dasharray="2 4"/>',
+        label(28, 204, "ACADEMIC TIMELINE"),
+        f"  {track}",
+        f"  {nodes}",
+        f"  {cap}",
+        label(28, 284, "STUDY PERIOD · 2026–2030", 0.9, size=9.5, spacing=1),
+        label(372, 284, "EXPECTED GRADUATION · 2030", 0.9, "end", size=9.5, spacing=1),
+    ])
+    return card("aed", "EDUCATION", pill, body,
+                "Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech in Electronics and Communication Engineering "
+                "with specialization in Artificial Intelligence. Currently enrolled. Study period 2026 to 2030; expected graduation 2030.",
+                h=300, title="Education")
 
 
 def build_interests() -> str:
     icon = (f'<g transform="translate(358 35)" fill="none" stroke="{ROSE}" stroke-opacity="0.85">'
             '<rect x="-8" y="-8" width="16" height="16" rx="2"/><rect x="-3.5" y="-3.5" width="7" height="7" fill="#451126"/>'
             '<path d="M-4 -8V-12M0 -8V-12M4 -8V-12M-4 8V12M0 8V12M4 8V12M-8 -4H-12M-8 0H-12M-8 4H-12M8 -4H12M8 0H12M8 4H12"/></g>')
+    tag = lambda y: label(372, y, "LEARNING", 0.75, "end", size=9, spacing=1.5)
     body = "\n".join([
-        label(28, 80, "ACADEMIC"),
-        item(103, "Artificial Intelligence"),
-        item(127, "Electronics & Communication Engineering"),
-        label(28, 157, "TECHNICAL"),
-        item(180, "Python"),
-        item(204, "SQL"),
-        item(228, "Beginner Competitive Programming"),
-        f'  <g fill="none" stroke="{ROSE}" stroke-opacity="0.3"><path d="M400 176H378L366 188H344"/><path d="M400 200H360"/><path d="M400 224H384L374 234"/></g>',
-        f'  <g fill="{MIDNIGHT}" stroke="{PALE}" stroke-opacity="0.7"><circle cx="344" cy="188" r="2.6"/><circle cx="360" cy="200" r="2.6"/><circle cx="374" cy="234" r="2.6"/></g>',
+        label(28, 82, "ACADEMIC INTERESTS"),
+        item(106, "Electronics & Communication Engineering"),
+        item(130, "Artificial Intelligence"),
+        item(154, "Communication Systems"),
+        f'  <line x1="28" y1="172" x2="372" y2="172" stroke="{WINE}" stroke-dasharray="2 4"/>',
+        label(28, 194, "TECHNICAL SKILLS · CURRENTLY LEARNING"),
+        item(218, "Python"), tag(217),
+        item(242, "SQL"), tag(241),
+        item(266, "Data Structures"), tag(265),
+        f'  <g fill="none" stroke="{ROSE}" stroke-opacity="0.3"><path d="M400 128H386L376 138H354"/><path d="M400 150H364"/></g>',
+        f'  <g fill="{MIDNIGHT}" stroke="{PALE}" stroke-opacity="0.7"><circle cx="354" cy="138" r="2.6"/><circle cx="364" cy="150" r="2.6"/></g>',
     ])
-    return card("ait", "ACADEMIC & TECHNICAL INTERESTS", icon, body,
-                "Academic: Artificial Intelligence; Electronics and Communication Engineering. "
-                "Technical: Python; SQL; beginner competitive programming.")
+    return card("ait", "INTERESTS & SKILLS", icon, body,
+                "Academic interests: Electronics and Communication Engineering; Artificial Intelligence; Communication Systems. "
+                "Technical skills, currently learning: Python; SQL; Data Structures.", h=300, title="Academic Interests and Technical Skills")
 
 
 def build_music() -> str:
     icon = (f'<g transform="translate(356 36)" fill="{ROSE}" fill-opacity="0.9">'
             '<ellipse cx="-4" cy="6" rx="4.5" ry="3.4" transform="rotate(-20 -4 6)"/>'
             f'<path d="M0 5V-11L8 -8V-4L0 -6.5" fill="none" stroke="{ROSE}" stroke-width="1.5"/></g>')
-    kx, ky, kw, kh = 278, 78, 13, 64
+    # piano
+    kx, ky, kw, kh = 278, 72, 13, 50
     keys = "".join(f'<rect x="{kx + i*kw}" y="{ky}" width="{kw}" height="{kh}" rx="1.5" fill="{PALE}" fill-opacity="0.88" stroke="{MIDNIGHT}"/>' for i in range(7))
     press = "".join(
         f'<rect x="{kx + i*kw}" y="{ky}" width="{kw}" height="{kh}" rx="1.5" fill="{ROSE}" opacity="0">'
         f'<animate attributeName="opacity" values="0;0.9;0" dur="2.8s" begin="{b}s" repeatCount="indefinite"/></rect>'
         for i, b in ((0, 0), (2, 0.7), (4, 1.4), (6, 2.1)))
-    blacks = "".join(f'<rect x="{kx + (i+1)*kw - 4}" y="{ky}" width="8" height="38" rx="1" fill="{MIDNIGHT}"/>' for i in (0, 1, 3, 4, 5))
-    base = 206
-    heights = [10, 18, 26, 14, 30, 20, 12, 24, 16]
-    bars = ""
-    for i, hgt in enumerate(heights):
-        alt = heights[(i + 3) % len(heights)]
-        x = kx + 2 + i * 10
-        bars += (f'<rect x="{x}" y="{base - hgt}" width="6" height="{hgt}" rx="1.5" fill="{ROSE}" fill-opacity="{n(0.45 + 0.05 * (i % 4))}">'
-                 f'<animate attributeName="height" values="{hgt};{alt};{hgt}" dur="1.6s" begin="{0.12*i:.2f}s" repeatCount="indefinite"/>'
-                 f'<animate attributeName="y" values="{base-hgt};{base-alt};{base-hgt}" dur="1.6s" begin="{0.12*i:.2f}s" repeatCount="indefinite"/></rect>')
+    blacks = "".join(f'<rect x="{kx + (i+1)*kw - 4}" y="{ky}" width="8" height="30" rx="1" fill="{MIDNIGHT}"/>' for i in (0, 1, 3, 4, 5))
+    # qualification seal
+    seal = (f'<g transform="translate(330 150)">'
+            f'<path d="M-7 9L-11 24L-5 20L-2 26L1 11M7 9L11 24L5 20L2 26L-1 11" fill="{WINE}" stroke="{ROSE}" stroke-width="0.8"/>'
+            f'<circle r="13" fill="{BURGUNDY}" stroke="{PALE}" stroke-width="1.2"/><circle r="9.5" fill="none" stroke="{ROSE}" stroke-dasharray="1.5 2"/>'
+            f'<ellipse cx="-2" cy="3.5" rx="3.2" ry="2.4" fill="{PALE}" transform="rotate(-20 -2 3.5)"/>'
+            f'<path d="M1 3V-6.5L5.5 -4.8" fill="none" stroke="{PALE}" stroke-width="1.3"/></g>')
+    # guitar (horizontal, neck to the right)
+    gy = 194
+    guitar = (f'<path d="M270 {gy}C270 {gy-15} 290 {gy-16} 294 {gy-8}C298 {gy-12} 312 {gy-11} 312 {gy}C312 {gy+11} 298 {gy+12} 294 {gy+8}'
+              f'C290 {gy+16} 270 {gy+15} 270 {gy}Z" fill="{BURGUNDY}" stroke="{PALE}" stroke-width="1.2"/>'
+              f'<circle cx="290" cy="{gy}" r="4.6" fill="{MIDNIGHT}" stroke="{PALE}" stroke-opacity="0.6"/>'
+              f'<rect x="276" y="{gy-5}" width="3" height="10" rx="1" fill="{PALE}" fill-opacity="0.7"/>'
+              f'<rect x="311" y="{gy-2.5}" width="46" height="5" fill="{PALE}" fill-opacity="0.35"/>'
+              f'<g stroke="{PALE}" stroke-opacity="0.6" stroke-width="0.8">' +
+              "".join(f'<line x1="{x}" y1="{gy-2.5}" x2="{x}" y2="{gy+2.5}"/>' for x in (318, 325, 332, 339, 346, 352)) + "</g>"
+              f'<path d="M356 {gy-4}h12l2 3v2l-2 3h-12z" fill="{BURGUNDY}" stroke="{PALE}" stroke-width="1"/>'
+              f'<g fill="{PALE}"><circle cx="360" cy="{gy-6}" r="1.3"/><circle cx="365" cy="{gy-6}" r="1.3"/><circle cx="360" cy="{gy+6}" r="1.3"/><circle cx="365" cy="{gy+6}" r="1.3"/></g>'
+              f'<g stroke="{IVORY}" stroke-width="0.5">' +
+              "".join(f'<line x1="278" y1="{gy+d}" x2="367" y2="{gy+d}" stroke-opacity="0.55"><animate attributeName="stroke-opacity" values="0.55;0.95;0.55" dur="1.8s" begin="{0.3*k}s" repeatCount="indefinite"/></line>'
+                      for k, d in enumerate((-1.5, 0, 1.5))) + "</g>")
+    # headphones with sound waves
+    hx, hy = 318, 240
+    phones = (f'<path d="M{hx-15} {hy+2}A15 15 0 0 1 {hx+15} {hy+2}" fill="none" stroke="{PALE}" stroke-width="2.2" stroke-linecap="round"/>'
+              f'<rect x="{hx-20}" y="{hy-1}" width="8" height="15" rx="3" fill="{BURGUNDY}" stroke="{PALE}" stroke-width="1.2"/>'
+              f'<rect x="{hx+12}" y="{hy-1}" width="8" height="15" rx="3" fill="{BURGUNDY}" stroke="{PALE}" stroke-width="1.2"/>' +
+              "".join(f'<path d="M{hx+26+6*k} {hy-1-3*k}q{5+2*k} {8+3*k} 0 {16+6*k}" fill="none" stroke="{ROSE}" stroke-width="1.3" stroke-opacity="0.7">'
+                      f'<animate attributeName="stroke-opacity" values="0.15;0.85;0.15" dur="1.6s" begin="{0.25*k}s" repeatCount="indefinite"/></path>'
+                      for k in range(3)))
     body = "\n".join([
-        item(94, "Keyboard", 18),
-        label(50, 112, "TRINITY COLLEGE LONDON"),
-        label(50, 126, "INITIAL & GRADE 1 QUALIFIED"),
-        item(168, "Amateur Guitar", 18),
-        item(208, "Listening to Music", 18),
+        item(90, "Keyboard", 18),
+        f'  <line x1="51" y1="102" x2="51" y2="158" stroke="{ROSE}" stroke-opacity="0.7" stroke-width="2"/>',
+        f'  <text x="62" y="117" font-family="{SERIF}" font-size="13.5" font-style="italic" fill="{IVORY}">Trinity College London –</text>',
+        f'  <text x="62" y="135" font-family="{SANS}" font-size="12.5" fill="{PALE}">Rock &amp; Pop Keyboard Examinations:</text>',
+        f'  <text x="62" y="152" font-family="{SANS}" font-size="12.5" fill="{PALE}">Initial and Grade 1 Qualified.</text>',
         f"  {keys}{press}{blacks}",
-        f'  <line x1="{kx}" y1="{base + 0.5}" x2="{kx + 7*kw}" y2="{base + 0.5}" stroke="{WINE}"/>',
-        f"  {bars}",
-        f'  <path d="M28 236 Q48 226 68 236 T108 236 T148 236 T188 236 T228 236" fill="none" stroke="{ROSE}" stroke-opacity="0.3"/>',
+        f"  {seal}",
+        item(200, "Guitar", 18),
+        f"  {guitar}",
+        item(240, "Listening to Music", 18),
+        label(50, 257, "LEISURE", 0.75),
+        f"  {phones}",
     ])
     return card("amu", "MUSIC & CREATIVE PURSUITS", icon, body,
-                "Keyboard: Trinity College London Initial and Grade 1 qualified. Amateur guitar. Listening to music.")
+                "Keyboard: Trinity College London – Rock & Pop Keyboard Examinations: Initial and Grade 1 Qualified. "
+                "Guitar. Listening to music (leisure).", h=280)
 
 
 def build_sports() -> str:
@@ -465,13 +545,15 @@ def build_sports() -> str:
              '<animate attributeName="cx" values="48;190" dur="3s" repeatCount="indefinite"/>'
              '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3s" repeatCount="indefinite"/></circle>')
     body = "\n".join([
+        '  <g transform="translate(0 10)">',
         item(104, "Running", 20),
         item(148, "Lawn Tennis", 20),
         f"  {track}",
         f"  {court}",
         f"  {ball}",
+        "  </g>",
     ])
-    return card("asp", "SPORTS & RECREATION", icon, body, "Running. Lawn tennis.")
+    return card("asp", "SPORTS & RECREATION", icon, body, "Running. Lawn tennis.", h=280)
 
 
 # ---------------------------------------------------------------------- badges
@@ -492,20 +574,38 @@ BADGES = [("github", "GitHub", "vidhurikasingh-567"), ("linkedin", "LinkedIn", "
           ("leetcode", "LeetCode", "vidhurikasingh567"), ("codeforces", "Codeforces", "vidhurikasingh")]
 
 
-def build_badge(key, label_text, handle) -> str:
-    u = "vc" + key[:2]
+def build_connect(key, label_text, handle, mobile=False) -> str:
+    """A large, square profile card. Same 196-unit artwork; the mobile file is drawn smaller
+    so two fit side by side on a phone while four fit across on desktop."""
+    u = "cc" + key[:2] + ("m" if mobile else "")
+    size = 150 if mobile else 196
     logo = "".join(f'<path d="{d}" fill="{c}"/>' for c, d in LOGOS[key])
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-labelledby="{u}-t">
-  <title id="{u}-t">{escape(label_text)}: {escape(handle)}</title>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 196 196" role="img" aria-labelledby="{u}-t">
+  <title id="{u}-t">{escape(label_text)} profile: {escape(handle)}</title>
   <defs>
     <linearGradient id="{u}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{MIDNIGHT}"/><stop offset="1" stop-color="#2A0E1B"/></linearGradient>
+    <radialGradient id="{u}-glow" cx="0.5" cy="0.38" r="0.5"><stop offset="0" stop-color="{WINE}" stop-opacity="0.55"/><stop offset="1" stop-color="{MIDNIGHT}" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="259" height="55" rx="12" fill="url(#{u}-bg)" stroke="{ROSE}" stroke-opacity="0.4"/>
-  <rect x="11" y="10" width="36" height="36" rx="9" fill="{WINE_DARK}" stroke="{WINE}"/>
-  <g transform="translate(18 17) scale(0.9167)">{logo}</g>
-  <text x="60" y="25" font-family="{SANS}" font-size="15" font-weight="600" fill="{IVORY}">{escape(label_text)}</text>
-  <text x="60" y="42" font-family="{MONO}" font-size="11" fill="{ROSE}">{escape(handle)}</text>
-  <path d="M232 22l6 6-6 6" fill="none" stroke="{ROSE}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="url(#{u}-bg)"/>
+  <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="url(#{u}-glow)"/>
+  <rect x="0.5" y="0.5" width="195" height="195" rx="16" fill="none" stroke="{ROSE}" stroke-opacity="0.45"/>
+  <g fill="none" stroke="{ROSE}" stroke-opacity="0.32">
+    <path d="M0 44H14L24 34V20"/><path d="M0 60H10"/>
+    <path d="M196 146H182L172 156V174"/><path d="M196 130H186"/>
+  </g>
+  <g fill="{MIDNIGHT}" stroke="{PALE}" stroke-opacity="0.7"><circle cx="24" cy="20" r="2.6"/><circle cx="172" cy="174" r="2.6"/></g>
+  <path d="M0 44H14L24 34V20" fill="none" stroke="{IVORY}" stroke-width="1.4" pathLength="100" stroke-dasharray="12 88" opacity="0">
+    <animate attributeName="stroke-dashoffset" values="12;-88" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M169 22L177 14M171 14H177V20" fill="none" stroke="{ROSE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="98" cy="80" r="52" fill="none" stroke="{ROSE}" stroke-opacity="0.3" stroke-dasharray="2 5">
+    <animateTransform attributeName="transform" type="rotate" from="0 98 80" to="360 98 80" dur="60s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="98" cy="80" r="44" fill="{WINE_DARK}" stroke="{WINE}"/>
+  <g transform="translate(70 52) scale(2.3333)">{logo}</g>
+  <text x="98" y="158" text-anchor="middle" font-family="{SERIF}" font-size="21" fill="{IVORY}">{escape(label_text)}</text>
+  <text x="98" y="177" text-anchor="middle" font-family="{MONO}" font-size="10.5" fill="{ROSE}">{escape(handle)}</text>
 </svg>
 '''
 
@@ -632,6 +732,7 @@ def main() -> None:
         "assets/vidhurika-hero.svg": build_hero(),
         "assets/about/intro.svg": build_intro(mobile=False),
         "assets/about/intro-mobile.svg": build_intro(mobile=True),
+        "assets/about/education.svg": build_education(),
         "assets/about/interests.svg": build_interests(),
         "assets/about/music.svg": build_music(),
         "assets/about/sports.svg": build_sports(),
@@ -645,7 +746,8 @@ def main() -> None:
         "assets/skills/ece-ai-mobile.svg": build_ece_ai(mobile=True),
     }
     for key, lab, handle in BADGES:
-        outputs[f"assets/connect/{key}.svg"] = build_badge(key, lab, handle)
+        outputs[f"assets/connect/{key}.svg"] = build_connect(key, lab, handle)
+        outputs[f"assets/connect/{key}-mobile.svg"] = build_connect(key, lab, handle, mobile=True)
     for path, svg in outputs.items():
         p = ROOT / path
         p.parent.mkdir(parents=True, exist_ok=True)

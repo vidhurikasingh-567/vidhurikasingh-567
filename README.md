@@ -2,7 +2,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/vidhurika-hero-static.svg">
-    <img src="./assets/vidhurika-hero.svg" width="100%" alt="Vidhurika Singh — B.Tech Student, Electronics &amp; Communication Engineering (AI), IGDTUW">
+    <img src="./assets/vidhurika-hero.svg" width="100%" alt="Vidhurika Singh — B.Tech in Electronics and Communication Engineering with specialization in Artificial Intelligence, Indira Gandhi Delhi Technical University for Women (IGDTUW), 2026–2030">
   </picture>
 </p>
 
@@ -14,30 +14,30 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/about/intro-mobile.svg">
-    <img src="./assets/about/intro.svg" width="804" alt="$ cat intro.txt — Hi, I'm Vidhurika, exploring where electronics meets artificial intelligence. A B.Tech student in Electronics &amp; Communication Engineering (AI) at IGDTUW, practising problem-solving and documenting what I learn along the way.">
+    <img src="./assets/about/intro.svg" width="804" alt="$ cat intro.txt — Hi, I'm Vidhurika, exploring where electronics meets artificial intelligence. A B.Tech student at IGDTUW (2026–2030), practising problem-solving and documenting what I learn along the way. Academic interests: electronics and communication engineering, artificial intelligence, communication systems. Currently learning: Python, SQL, data structures.">
   </picture>
 </p>
 
 <!-- 400px cards: two per row on desktop, stacked at full size on mobile. -->
 <p align="center">
-  <img src="./assets/about/education.svg" width="400" alt="Education — Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech, currently enrolled. Electronics &amp; Communication Engineering, specialisation in Artificial Intelligence.">
-  <img src="./assets/about/interests.svg" width="400" alt="Academic &amp; Technical Interests — Artificial Intelligence; Electronics &amp; Communication Engineering; Python; SQL; beginner competitive programming.">
+  <img src="./assets/about/education.svg" width="400" alt="Education — Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech in Electronics and Communication Engineering with specialization in Artificial Intelligence. Currently enrolled. Academic timeline 2026–2030; expected graduation 2030.">
+  <img src="./assets/about/interests.svg" width="400" alt="Academic interests — Electronics &amp; Communication Engineering; Artificial Intelligence; Communication Systems. Technical skills, currently learning — Python; SQL; Data Structures.">
 </p>
 <p align="center">
-  <img src="./assets/about/music.svg" width="400" alt="Music &amp; Creative Pursuits — Keyboard (Trinity College London Initial and Grade 1 qualified); amateur guitar; listening to music.">
+  <img src="./assets/about/music.svg" width="400" alt="Music &amp; Creative Pursuits — Keyboard: Trinity College London – Rock &amp; Pop Keyboard Examinations: Initial and Grade 1 Qualified. Guitar. Listening to music (leisure).">
   <img src="./assets/about/sports.svg" width="400" alt="Sports &amp; Recreation — Running; lawn tennis.">
 </p>
 
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/about/journey-mobile.svg">
-    <img src="./assets/about/journey.svg" width="804" alt="Current Journey — Studying B.Tech in ECE (AI) at IGDTUW; practising beginner problem-solving on LeetCode &amp; Codeforces; documenting and sharing what I learn here on GitHub.">
+    <img src="./assets/about/journey.svg" width="804" alt="Current Journey — Studying for a B.Tech at IGDTUW (2026–2030), currently enrolled; practising beginner problem-solving on LeetCode &amp; Codeforces; documenting and sharing what I learn here on GitHub.">
   </picture>
 </p>
 
 <br>
 
-## ✦ Technical Skills
+## ✦ Technical Skills · Currently Learning
 
 <!-- Three 264px skill cards: one row on desktop, wrapping on narrower screens. All learning-level. -->
 <p align="center">
@@ -76,12 +76,12 @@
 
 I'm a beginner in competitive programming, practising problem-solving on LeetCode and Codeforces.
 
+<!-- Four large profile cards: four across on desktop; smaller copies on phones fit two per row. -->
 <p align="center">
-  <a href="https://github.com/vidhurikasingh-567"><img src="./assets/connect/github.svg" width="240" alt="GitHub: vidhurikasingh-567"></a>
-  <a href="https://www.linkedin.com/in/vidhurika-singh-768045424/"><img src="./assets/connect/linkedin.svg" width="240" alt="LinkedIn: Vidhurika Singh"></a>
-  <br>
-  <a href="https://leetcode.com/u/vidhurikasingh567/"><img src="./assets/connect/leetcode.svg" width="240" alt="LeetCode: vidhurikasingh567"></a>
-  <a href="https://codeforces.com/profile/vidhurikasingh"><img src="./assets/connect/codeforces.svg" width="240" alt="Codeforces: vidhurikasingh"></a>
+  <a href="https://github.com/vidhurikasingh-567"><picture><source media="(max-width: 600px)" srcset="./assets/connect/github-mobile.svg"><img src="./assets/connect/github.svg" alt="GitHub — vidhurikasingh-567"></picture></a>
+  <a href="https://www.linkedin.com/in/vidhurika-singh-768045424/"><picture><source media="(max-width: 600px)" srcset="./assets/connect/linkedin-mobile.svg"><img src="./assets/connect/linkedin.svg" alt="LinkedIn — Vidhurika Singh"></picture></a>
+  <a href="https://leetcode.com/u/vidhurikasingh567/"><picture><source media="(max-width: 600px)" srcset="./assets/connect/leetcode-mobile.svg"><img src="./assets/connect/leetcode.svg" alt="LeetCode — vidhurikasingh567"></picture></a>
+  <a href="https://codeforces.com/profile/vidhurikasingh"><picture><source media="(max-width: 600px)" srcset="./assets/connect/codeforces-mobile.svg"><img src="./assets/connect/codeforces.svg" alt="Codeforces — vidhurikasingh"></picture></a>
 </p>
 
 <br>

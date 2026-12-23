@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="316" viewBox="0 0 400 316" role="img" aria-labelledby="ajm-t ajm-d">
   <title id="ajm-t">Current Journey</title>
-  <desc id="ajm-d">Current journey: Studying B.Tech in ECE (AI) at IGDTUW. Practising beginner problem-solving on LeetCode and Codeforces. Documenting and sharing what I learn here on GitHub.</desc>
+  <desc id="ajm-d">Current journey: Studying for a B.Tech in Electronics and Communication Engineering with specialization in Artificial Intelligence at IGDTUW, 2026–2030, currently enrolled. Practising beginner problem-solving on LeetCode and Codeforces. Documenting and sharing what I learn here on GitHub.</desc>
   <defs>
     <linearGradient id="ajm-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#10070C"/>
@@ -27,7 +27,7 @@
   <circle cx="40" cy="86" r="5" fill="#451126" stroke="#E5B5C7" stroke-width="1.2"/>
   <text x="64" y="80" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#C77B9B">01</text>
   <text x="64" y="102" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" fill="#F8F0F3">Studying</text>
-  <text x="64" y="124" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7">B.Tech in ECE (AI) at IGDTUW</text>
+  <text x="64" y="124" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#E5B5C7">B.Tech at IGDTUW · 2026–2030</text>
   <circle cx="40" cy="170" r="5" fill="#451126" stroke="#E5B5C7" stroke-width="1.2"/>
   <text x="64" y="164" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#C77B9B">02</text>
   <text x="64" y="186" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" fill="#F8F0F3">Practising</text>
