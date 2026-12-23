@@ -1,18 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-labelledby="vcco-t">
   <title id="vcco-t">Codeforces: vidhurikasingh</title>
   <defs>
-    <linearGradient id="vcco-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10070C"/>
-      <stop offset="1" stop-color="#2A0E1B"/>
-    </linearGradient>
-    <linearGradient id="vcco-ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#E5B5C7"/>
-      <stop offset="1" stop-color="#701A3D"/>
-    </linearGradient>
+    <linearGradient id="vcco-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#2A0E1B"/></linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="259" height="55" rx="12" fill="url(#vcco-bg)" stroke="#701A3D"/>
-  <circle cx="30" cy="28" r="17" fill="#451126" stroke="url(#vcco-ring)" stroke-width="1.4"/>
-  <text x="30" y="33.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="15" fill="#F8F0F3">CF</text>
+  <rect x="0.5" y="0.5" width="259" height="55" rx="12" fill="url(#vcco-bg)" stroke="#C77B9B" stroke-opacity="0.4"/>
+  <rect x="11" y="10" width="36" height="36" rx="9" fill="#190B12" stroke="#701A3D"/>
+  <g transform="translate(18 17) scale(0.9167)"><path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.673 21 0 20.328 0 19.5V9c0-.828.673-1.5 1.5-1.5h3z" fill="#FFC93C"/><path d="M13.5 3c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.827 0-1.5-.672-1.5-1.5v-15c0-.828.673-1.5 1.5-1.5h3z" fill="#1E88E5"/><path d="M22.5 10.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z" fill="#E53935"/></g>
   <text x="60" y="25" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F8F0F3">Codeforces</text>
   <text x="60" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C77B9B">vidhurikasingh</text>
   <path d="M232 22l6 6-6 6" fill="none" stroke="#C77B9B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>

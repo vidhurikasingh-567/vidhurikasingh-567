@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="220" viewBox="0 0 264 220" role="img" aria-labelledby="skds-t skds-d">
+  <title id="skds-t">Data Structures</title>
+  <desc id="skds-d">Data Structures, learning level: Fundamental data structures and problem-solving concepts.</desc>
+  <defs>
+    <linearGradient id="skds-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#190B12"/></linearGradient>
+    <radialGradient id="skds-glow" cx="0" cy="0" r="0.9"><stop offset="0" stop-color="#451126" stop-opacity="0.7"/><stop offset="1" stop-color="#10070C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skds-rule" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="240" y2="0"><stop offset="0" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="264" height="220" rx="14" fill="url(#skds-bg)"/>
+  <rect width="264" height="220" rx="14" fill="url(#skds-glow)"/>
+  <rect x="0.5" y="0.5" width="263" height="219" rx="13.5" fill="none" stroke="#701A3D" stroke-opacity="0.8"/>
+  <rect x="24" y="24" width="46" height="46" rx="11" fill="#190B12" stroke="#701A3D"/>
+  <g transform="translate(33 33)"><g stroke="#C77B9B" stroke-width="1.6"><line x1="14" y1="4" x2="7" y2="14"/><line x1="14" y1="4" x2="21" y2="14"/><line x1="7" y1="14" x2="3" y2="24"/><line x1="7" y1="14" x2="11" y2="24"/><line x1="21" y1="14" x2="25" y2="24"/></g><circle cx="14" cy="4" r="3.2" fill="#E5B5C7" stroke="#E5B5C7" stroke-width="1.4"/><circle cx="7" cy="14" r="3.2" fill="#451126" stroke="#E5B5C7" stroke-width="1.4"/><circle cx="21" cy="14" r="3.2" fill="#451126" stroke="#E5B5C7" stroke-width="1.4"/><circle cx="3" cy="24" r="3.2" fill="#451126" stroke="#E5B5C7" stroke-width="1.4"/><circle cx="11" cy="24" r="3.2" fill="#451126" stroke="#E5B5C7" stroke-width="1.4"/><circle cx="25" cy="24" r="3.2" fill="#451126" stroke="#E5B5C7" stroke-width="1.4"/></g>
+  <rect x="164.5" y="30.5" width="76" height="20" rx="10" fill="#451126" fill-opacity="0.5" stroke="#C77B9B" stroke-opacity="0.6"/>
+  <text x="202.5" y="44.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="2" fill="#E5B5C7">LEARNING</text>
+  <text x="24" y="108" font-family="Georgia, 'Times New Roman', Times, serif" font-size="25" fill="#F8F0F3">Data Structures</text>
+  <text x="24" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="2" fill="#C77B9B">CORE CONCEPTS</text>
+  <line x1="24" y1="146" x2="240" y2="146" stroke="url(#skds-rule)"/>
+  <text x="24" y="172" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#E5B5C7">Fundamental data structures</text>
+  <text x="24" y="192" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#E5B5C7">and problem-solving concepts.</text>
+  <g fill="none" stroke="#C77B9B" stroke-opacity="0.28"><path d="M264 96H250L240 106V118"/></g>
+  <circle cx="240" cy="118" r="2.4" fill="#10070C" stroke="#E5B5C7" stroke-opacity="0.7">
+    <animate attributeName="stroke-opacity" values="0.7;0.2;0.7" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>

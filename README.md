@@ -10,19 +10,22 @@
 
 ## ✦ About
 
-<h3 align="center"><i>Hi, I'm Vidhurika — exploring where electronics meets artificial intelligence.</i></h3>
-
+<!-- Typed terminal intro. Every character is visible by default; the typing runs where SVG animation is supported. -->
 <p align="center">
-  A B.Tech student in Electronics &amp; Communication Engineering (AI) at IGDTUW,<br>
-  practising problem-solving and documenting what I learn along the way.
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/about/intro-mobile.svg">
+    <img src="./assets/about/intro.svg" width="804" alt="$ cat intro.txt — Hi, I'm Vidhurika, exploring where electronics meets artificial intelligence. A B.Tech student in Electronics &amp; Communication Engineering (AI) at IGDTUW, practising problem-solving and documenting what I learn along the way.">
+  </picture>
 </p>
 
-<br>
-
-<!-- Two 400px cards: side by side on desktop, stacked at full size on mobile. -->
+<!-- 400px cards: two per row on desktop, stacked at full size on mobile. -->
 <p align="center">
   <img src="./assets/about/education.svg" width="400" alt="Education — Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech, currently enrolled. Electronics &amp; Communication Engineering, specialisation in Artificial Intelligence.">
-  <img src="./assets/about/interests.svg" width="400" alt="Areas of Interest — Artificial Intelligence; Electronics &amp; Communication; Python &amp; SQL; Competitive Programming (beginner).">
+  <img src="./assets/about/interests.svg" width="400" alt="Academic &amp; Technical Interests — Artificial Intelligence; Electronics &amp; Communication Engineering; Python; SQL; beginner competitive programming.">
+</p>
+<p align="center">
+  <img src="./assets/about/music.svg" width="400" alt="Music &amp; Creative Pursuits — Keyboard (Trinity College London Initial and Grade 1 qualified); amateur guitar; listening to music.">
+  <img src="./assets/about/sports.svg" width="400" alt="Sports &amp; Recreation — Running; lawn tennis.">
 </p>
 
 <p align="center">
@@ -36,9 +39,18 @@
 
 ## ✦ Technical Skills
 
+<!-- Three 264px skill cards: one row on desktop, wrapping on narrower screens. All learning-level. -->
 <p align="center">
-  <img src="./assets/skills/python.svg" width="150" alt="Python">
-  <img src="./assets/skills/sql.svg" width="150" alt="SQL">
+  <img src="./assets/skills/python.svg" width="264" alt="Python — learning: building programming fundamentals and practising problem-solving.">
+  <img src="./assets/skills/sql.svg" width="264" alt="SQL — learning: database concepts and the fundamentals of queries.">
+  <img src="./assets/skills/data-structures.svg" width="264" alt="Data Structures — learning: fundamental data structures and problem-solving concepts.">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/skills/ece-ai-mobile.svg">
+    <img src="./assets/skills/ece-ai.svg" width="804" alt="ECE × AI — Academic exploration within the B.Tech programme at IGDTUW: Electronics &amp; Communication (core engineering discipline) and Artificial Intelligence (programme specialisation).">
+  </picture>
 </p>
 
 <br>
