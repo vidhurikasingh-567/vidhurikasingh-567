@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="190" viewBox="0 0 860 190" role="img" aria-labelledby="vhph-t">
+  <title id="vhph-t">Contribution heatmap: awaiting first sync</title>
+  <defs>
+    <linearGradient id="vhph-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <radialGradient id="vhph-gl" cx="0.85" cy="0" r="0.8">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.35"/><stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="860" height="190" rx="14" fill="url(#vhph-bg)"/>
+  <rect width="860" height="190" rx="14" fill="url(#vhph-gl)"/>
+  <rect x="0.5" y="0.5" width="859" height="189" rx="13.5" fill="none" stroke="#701A3D" stroke-opacity="0.6"/>
+  <text x="32" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3" fill="#C77B9B">AWAITING FIRST SYNC</text>
+  <text x="32" y="68" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">Contribution heatmap</text>
+  <text x="828" y="38" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C77B9B" fill-opacity="0.75">no data yet</text>
+  <text x="430.0" y="125.0" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#E5B5C7">This card is generated from live GitHub data by a scheduled GitHub Action.</text>
+  <text x="430.0" y="149.0" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#C77B9B" fill-opacity="0.8">It will appear here after the workflow first runs.</text>
+
+</svg>

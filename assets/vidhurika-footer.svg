@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="vf-title">
+  <title id="vf-title">Vidhurika Singh</title>
+  <defs>
+    <style>
+      .vf-serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+      .vf-mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+    <linearGradient id="vf-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="0.5" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#10070C"/>
+    </linearGradient>
+    <radialGradient id="vf-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vf-rule-l" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="420" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="1" stop-color="#C77B9B"/>
+    </linearGradient>
+    <linearGradient id="vf-rule-r" gradientUnits="userSpaceOnUse" x1="1080" y1="0" x2="780" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="1" stop-color="#C77B9B"/>
+    </linearGradient>
+    <linearGradient id="vf-name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E5B5C7"/>
+      <stop offset="0.5" stop-color="#F8F0F3">
+        <animate attributeName="stop-color" values="#F8F0F3;#E5B5C7;#F8F0F3" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#E5B5C7"/>
+    </linearGradient>
+    <filter id="vf-dot-f" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="vf-d"/>
+      <feMerge><feMergeNode in="vf-d"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="150" rx="16" fill="url(#vf-bg)"/>
+  <ellipse cx="600" cy="75" rx="420" ry="90" fill="url(#vf-glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="149" rx="15.5" fill="none" stroke="#701A3D" stroke-opacity="0.5"/>
+
+  <!-- rules either side of the name -->
+  <line x1="120" y1="70" x2="420" y2="70" stroke="url(#vf-rule-l)"/>
+  <line x1="780" y1="70" x2="1080" y2="70" stroke="url(#vf-rule-r)"/>
+  <circle cx="270" cy="70" r="2.5" fill="#F8F0F3" filter="url(#vf-dot-f)" opacity="0">
+    <animate attributeName="cx" values="130;410" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="930" cy="70" r="2.5" fill="#F8F0F3" filter="url(#vf-dot-f)" opacity="0">
+    <animate attributeName="cx" values="1070;790" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- small orbit glyph -->
+  <g transform="translate(600 30)">
+    <circle r="3" fill="#E5B5C7"/>
+    <g transform="rotate(0)">
+      <ellipse rx="16" ry="5" fill="none" stroke="#C77B9B" stroke-opacity="0.7"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <text x="600" y="82" text-anchor="middle" class="vf-serif" font-size="32" fill="url(#vf-name)" letter-spacing="1">Vidhurika Singh</text>
+  <text x="600" y="114" text-anchor="middle" class="vf-mono" font-size="11" letter-spacing="4" fill="#C77B9B" fill-opacity="0.8">ECE · AI  —  IGDTUW</text>
+</svg>

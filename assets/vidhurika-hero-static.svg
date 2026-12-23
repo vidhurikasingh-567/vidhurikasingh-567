@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="vh-title vh-desc">
+  <title id="vh-title">Vidhurika Singh</title>
+  <desc id="vh-desc">Vidhurika Singh. B.Tech Student, Electronics and Communication Engineering (AI), Indira Gandhi Delhi Technical University for Women. Burgundy banner with a technical grid, orbital geometry and a signal waveform.</desc>
+  <defs>
+    <style>
+      .vh-serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+      .vh-sans  { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .vh-mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+
+    <linearGradient id="vh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="0.55" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#2A0E1B"/>
+    </linearGradient>
+
+    <radialGradient id="vh-glow" cx="0.78" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#451126" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="vh-glow-b" cx="0.12" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#451126" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- moving sheen: rests off-canvas, sweeps across when SMIL runs -->
+    <linearGradient id="vh-sheen" gradientUnits="userSpaceOnUse" x1="-700" y1="0" x2="-100" y2="420">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E5B5C7" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="vh-name" gradientUnits="userSpaceOnUse" x1="76" y1="0" x2="680" y2="0">
+      <stop offset="0" stop-color="#F8F0F3"/>
+      <stop offset="0.55" stop-color="#F8F0F3"/>
+      <stop offset="1" stop-color="#E5B5C7"/>
+    </linearGradient>
+
+    <linearGradient id="vh-line" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="600" y2="0">
+      <stop offset="0" stop-color="#701A3D"/>
+      <stop offset="0.5" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#E5B5C7"/>
+    </linearGradient>
+
+    <linearGradient id="vh-wave-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#451126" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#701A3D"/>
+      <stop offset="0.6" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#E5B5C7" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <pattern id="vh-grid-minor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#C77B9B" stroke-opacity="0.07" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="vh-grid-major" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#vh-grid-minor)"/>
+      <path d="M120 0H0V120" fill="none" stroke="#C77B9B" stroke-opacity="0.13" stroke-width="0.6"/>
+    </pattern>
+
+    <radialGradient id="vh-fade" cx="0.62" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="vh-grid-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420">
+      <rect width="1200" height="420" fill="url(#vh-fade)"/>
+    </mask>
+
+    <filter id="vh-glow-f" filterUnits="userSpaceOnUse" x="40" y="206" width="600" height="60">
+      <feGaussianBlur stdDeviation="5" result="vh-b"/>
+      <feMerge><feMergeNode in="vh-b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="vh-dot-f" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="vh-d"/>
+      <feMerge><feMergeNode in="vh-d"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="vh-blur-f" x="-5%" y="-50%" width="110%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+
+    <!-- analog sine resolving into a digital square wave, then a calm baseline -->
+    <path id="vh-wave" d="M0 370 Q37.5 330 75 370 T150 370 T225 370 T300 370 T375 370 T450 370 T525 370 T600 370 L620 370 L620 350 L660 350 L660 390 L700 390 L700 350 L760 350 L760 390 L790 390 L790 350 L860 350 L860 390 L900 390 L900 370 L1200 370"/>
+  </defs>
+
+  <!-- canvas -->
+  <rect width="1200" height="420" rx="18" fill="url(#vh-bg)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#vh-glow)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#vh-glow-b)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#vh-grid-major)" mask="url(#vh-grid-mask)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#vh-sheen)"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="17.5" fill="none" stroke="#701A3D" stroke-opacity="0.55"/>
+
+  <!-- registration marks & labels -->
+  <g stroke="#C77B9B" stroke-opacity="0.5" stroke-width="1" fill="none">
+    <path d="M28 44V28H44"/>
+    <path d="M1156 28H1172V44"/>
+    <path d="M28 376V392H44"/>
+    <path d="M1172 376V392H1156"/>
+  </g>
+  <text x="56" y="40" class="vh-mono" font-size="11" letter-spacing="3" fill="#C77B9B" fill-opacity="0.7">PROFILE / README</text>
+  <text x="1144" y="40" class="vh-mono" font-size="11" letter-spacing="3" fill="#C77B9B" fill-opacity="0.7" text-anchor="end">ECE · AI</text>
+
+  <!-- orbital geometry -->
+  <g transform="translate(960 190)">
+    <line x1="-200" y1="0" x2="200" y2="0" stroke="#C77B9B" stroke-opacity="0.12"/>
+    <line x1="0" y1="-160" x2="0" y2="160" stroke="#C77B9B" stroke-opacity="0.12"/>
+    <circle r="134" fill="none" stroke="#C77B9B" stroke-opacity="0.28" stroke-width="6" stroke-dasharray="1 10.69"/>
+    <circle r="96" fill="none" stroke="#C77B9B" stroke-opacity="0.32" stroke-dasharray="2 6"/>
+    <g transform="rotate(-18)">
+      <ellipse rx="168" ry="56" fill="none" stroke="#C77B9B" stroke-opacity="0.38"/>
+    </g>
+    <g transform="rotate(28)">
+      <ellipse rx="150" ry="40" fill="none" stroke="#E5B5C7" stroke-opacity="0.18"/>
+    </g>
+    <circle r="22" fill="none" stroke="#C77B9B" stroke-opacity="0.55"/>
+    <circle r="6" fill="#E5B5C7" filter="url(#vh-dot-f)"/>
+    <!-- satellites -->
+    <g transform="rotate(-40)">
+      <circle cx="96" cy="0" r="4" fill="#F8F0F3" filter="url(#vh-dot-f)"/>
+    </g>
+    <g transform="rotate(150)">
+      <circle cx="58" cy="0" r="2.6" fill="#C77B9B"/>
+    </g>
+    <text x="112" y="-118" class="vh-mono" font-size="12" fill="#E5B5C7" fill-opacity="0.6">ƒ(t)</text>
+    <text x="-170" y="128" class="vh-mono" font-size="12" fill="#E5B5C7" fill-opacity="0.6">σ(x)</text>
+  </g>
+
+  <!-- identity -->
+  <text x="80" y="122" class="vh-mono" font-size="13" letter-spacing="4.5" fill="#C77B9B">ELECTRONICS × ARTIFICIAL INTELLIGENCE</text>
+  <text x="76" y="208" class="vh-serif" font-size="78" fill="url(#vh-name)" letter-spacing="0.5">Vidhurika Singh</text>
+
+  <!-- glowing underline -->
+  <path d="M80 236H600" stroke="url(#vh-line)" stroke-width="2.2" stroke-linecap="round" fill="none" filter="url(#vh-glow-f)" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/>
+
+  <text x="80" y="280" class="vh-sans" font-size="21" fill="#E5B5C7">B.Tech Student  ·  Electronics &amp; Communication Engineering (AI)</text>
+  <text x="80" y="312" class="vh-mono" font-size="12" letter-spacing="2" fill="#C77B9B" fill-opacity="0.85">INDIRA GANDHI DELHI TECHNICAL UNIVERSITY FOR WOMEN · IGDTUW</text>
+
+  <!-- signal waveform -->
+  <use xlink:href="#vh-wave" href="#vh-wave" fill="none" stroke="#C77B9B" stroke-opacity="0.35" stroke-width="3" filter="url(#vh-blur-f)"/>
+  <use xlink:href="#vh-wave" href="#vh-wave" fill="none" stroke="url(#vh-wave-grad)" stroke-width="1.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="0"/>
+
+  <!-- nodes on the baseline -->
+  <g fill="#10070C" stroke="#C77B9B">
+    <circle cx="980" cy="370" r="4.5" stroke-opacity="0.8"/>
+    <circle cx="1060" cy="370" r="4.5" stroke-opacity="0.8"/>
+    <circle cx="1140" cy="370" r="4.5" stroke-opacity="0.8"/>
+  </g>
+</svg>

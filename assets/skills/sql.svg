@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-labelledby="vksql-t">
+  <title id="vksql-t">SQL</title>
+  <defs>
+    <linearGradient id="vksql-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#2A0E1B"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="149" height="43" rx="10" fill="url(#vksql-bg)" stroke="#701A3D"/>
+  <circle cx="24" cy="22" r="5" fill="#451126" stroke="#C77B9B" stroke-width="1.2"/>
+  <circle cx="24" cy="22" r="1.8" fill="#E5B5C7"/>
+  <text x="40" y="27" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F8F0F3">SQL</text>
+</svg>
