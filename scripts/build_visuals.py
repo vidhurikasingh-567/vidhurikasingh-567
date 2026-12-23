@@ -361,21 +361,21 @@ def build_intro(mobile: bool) -> str:
 
 # ------------------------------------------------------------------------ cards
 
-def card(uid, kicker, icon, body, desc, h=260, title=None) -> str:
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{h}" viewBox="0 0 400 {h}" role="img" aria-labelledby="{uid}-t {uid}-d">
+def card(uid, kicker, icon, body, desc, h=260, title=None, w=400) -> str:
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="{uid}-t {uid}-d">
   <title id="{uid}-t">{escape(title or kicker.title())}</title>
   <desc id="{uid}-d">{escape(desc)}</desc>
   <defs>
     <linearGradient id="{uid}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{MIDNIGHT}"/><stop offset="1" stop-color="{WINE_DARK}"/></linearGradient>
     <radialGradient id="{uid}-glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="{BURGUNDY}" stop-opacity="0.75"/><stop offset="1" stop-color="{MIDNIGHT}" stop-opacity="0"/></radialGradient>
-    <linearGradient id="{uid}-rule" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="372" y2="0"><stop offset="0" stop-color="{ROSE}"/><stop offset="1" stop-color="{WINE}" stop-opacity="0"/></linearGradient>
+    <linearGradient id="{uid}-rule" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="{w-28}" y2="0"><stop offset="0" stop-color="{ROSE}"/><stop offset="1" stop-color="{WINE}" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect width="400" height="{h}" rx="14" fill="url(#{uid}-bg)"/>
-  <rect width="400" height="{h}" rx="14" fill="url(#{uid}-glow)"/>
-  <rect x="0.5" y="0.5" width="399" height="{h-1}" rx="13.5" fill="none" stroke="{WINE}" stroke-opacity="0.7"/>
+  <rect width="{w}" height="{h}" rx="14" fill="url(#{uid}-bg)"/>
+  <rect width="{w}" height="{h}" rx="14" fill="url(#{uid}-glow)"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="13.5" fill="none" stroke="{WINE}" stroke-opacity="0.7"/>
   <text x="28" y="40" font-family="{MONO}" font-size="11" letter-spacing="3" fill="{ROSE}">{escape(kicker)}</text>
   {icon}
-  <line x1="28" y1="56" x2="372" y2="56" stroke="url(#{uid}-rule)"/>
+  <line x1="28" y1="56" x2="{w-28}" y2="56" stroke="url(#{uid}-rule)"/>
 {body}
 </svg>
 '''
@@ -462,8 +462,13 @@ def build_interests() -> str:
                 "Technical skills, currently learning: Python; SQL; Data Structures.", h=300, title="Academic Interests and Technical Skills")
 
 
-def build_music() -> str:
-    icon = (f'<g transform="translate(356 36)" fill="{ROSE}" fill-opacity="0.9">'
+MUSIC_BENEFITS = ["helps me calm down and reset", "clears my head so I can think properly",
+                  "keeps me focused and patient", "lifts my mood on long days"]
+
+
+def build_music(mobile: bool = False) -> str:
+    w = 400 if mobile else 804
+    icon = (f'<g transform="translate({w - 44} 36)" fill="{ROSE}" fill-opacity="0.9">'
             '<ellipse cx="-4" cy="6" rx="4.5" ry="3.4" transform="rotate(-20 -4 6)"/>'
             f'<path d="M0 5V-11L8 -8V-4L0 -6.5" fill="none" stroke="{ROSE}" stroke-width="1.5"/></g>')
     # piano
@@ -512,48 +517,28 @@ def build_music() -> str:
         f"  {seal}",
         item(200, "Guitar", 18),
         f"  {guitar}",
+    ])
+    # "Listening to Music" with faint subtitles, drawn in the stacked (mobile) position;
+    # on desktop the block is moved up into the right-hand column.
+    subs = "\n".join(f'  <text x="62" y="{280 + 18*i}" font-family="{SERIF}" font-size="12.5" font-style="italic" '
+                     f'fill="{PALE}" fill-opacity="0.68">{escape(t)}</text>' for i, t in enumerate(MUSIC_BENEFITS))
+    listening = "\n".join([
         item(240, "Listening to Music", 18),
         label(50, 257, "LEISURE", 0.75),
+        f'  <line x1="51" y1="268" x2="51" y2="{290 + 18*(len(MUSIC_BENEFITS)-1)}" stroke="{ROSE}" stroke-opacity="0.35" stroke-width="2"/>',
+        subs,
         f"  {phones}",
     ])
-    return card("amu", "MUSIC & CREATIVE PURSUITS", icon, body,
+    if mobile:
+        body += "\n" + listening
+        h = 362
+    else:
+        body += (f'\n  <line x1="420" y1="78" x2="420" y2="222" stroke="{WINE}" stroke-dasharray="2 4"/>\n'
+                 f'  <g transform="translate(414 -150)">\n{listening}\n  </g>')
+        h = 248
+    return card("amu" + ("m" if mobile else ""), "CREATIVE PURSUITS", icon, body,
                 "Keyboard: Trinity College London – Rock & Pop Keyboard Examinations: Initial and Grade 1 Qualified. "
-                "Guitar. Listening to music (leisure).", h=280)
-
-
-def build_sports() -> str:
-    icon = (f'<g transform="translate(358 36)"><circle r="8" fill="none" stroke="{ROSE}" stroke-width="1.3"/>'
-            f'<path d="M-6 -5.3Q-1 0 -6 5.3M6 -5.3Q1 0 6 5.3" fill="none" stroke="{ROSE}" stroke-width="1.1"/></g>')
-    # perspective court
-    def xl(y, b, t):  # interpolate an edge between bottom (y=240) and top (y=96)
-        return b + (t - b) * (240 - y) / 144
-    court = (f'<g fill="none" stroke="{PALE}" stroke-opacity="0.55" stroke-width="1.1">'
-             f'<path d="M214 240L246 96H344L376 240Z"/>'
-             f'<path d="M234 240L260 96M356 240L330 96"/>'
-             f'<path d="M{n(xl(204,234,260))} 204H{n(xl(204,356,330))}M{n(xl(132,234,260))} 132H{n(xl(132,356,330))}M295 132V204"/></g>'
-             f'<line x1="{n(xl(168,214,246)) }" y1="168" x2="{n(xl(168,376,344))}" y2="168" stroke="{IVORY}" stroke-width="1.6"/>'
-             f'<path d="M{n(xl(168,214,246))} 168V156M{n(xl(168,376,344))} 168V156" stroke="{IVORY}" stroke-width="1.6"/>'
-             f'<g stroke="{ROSE}" stroke-opacity="0.35">' +
-             "".join(f'<line x1="{n(x)}" y1="157" x2="{n(x)}" y2="168"/>' for x in range(236, 356, 8)) + "</g>")
-    ball = (f'<g><circle cx="322" cy="118" r="6" fill="{PALE}"/>'
-            f'<path d="M317.5 114Q321 118 317.5 122M326.5 114Q323 118 326.5 122" fill="none" stroke="{WINE}" stroke-width="1"/>'
-            '<animateMotion path="M0 0Q-24 -70 -66 92Q-36 -30 0 0" dur="2.6s" repeatCount="indefinite"/></g>')
-    track = (f'<g fill="none" stroke="{ROSE}" stroke-opacity="0.4"><path d="M28 206H196"/><path d="M28 238H196"/></g>'
-             f'<path d="M28 222H196" stroke="{ROSE}" stroke-opacity="0.35" stroke-dasharray="6 6"/>'
-             f'<path d="M40 206V238" stroke="{PALE}" stroke-opacity="0.6"/>'
-             f'<circle cx="60" cy="222" r="3" fill="{IVORY}" opacity="0">'
-             '<animate attributeName="cx" values="48;190" dur="3s" repeatCount="indefinite"/>'
-             '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3s" repeatCount="indefinite"/></circle>')
-    body = "\n".join([
-        '  <g transform="translate(0 10)">',
-        item(104, "Running", 20),
-        item(148, "Lawn Tennis", 20),
-        f"  {track}",
-        f"  {court}",
-        f"  {ball}",
-        "  </g>",
-    ])
-    return card("asp", "SPORTS & RECREATION", icon, body, "Running. Lawn tennis.", h=280)
+                "Guitar. Listening to music (leisure): " + "; ".join(MUSIC_BENEFITS) + ".", h=h, w=w, title="Creative Pursuits")
 
 
 # ---------------------------------------------------------------------- badges
@@ -771,7 +756,7 @@ def main() -> None:
         "assets/about/education.svg": build_education(),
         "assets/about/interests.svg": build_interests(),
         "assets/about/music.svg": build_music(),
-        "assets/about/sports.svg": build_sports(),
+        "assets/about/music-mobile.svg": build_music(mobile=True),
         "assets/skills/python.svg": build_skill("python", "Python", "PROGRAMMING · FUNDAMENTALS",
                                                 ["Building programming fundamentals", "and practising problem-solving."]),
         "assets/skills/sql.svg": build_skill("sql", "SQL", "DATABASES · QUERY BASICS",

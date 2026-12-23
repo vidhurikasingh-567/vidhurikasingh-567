@@ -18,14 +18,16 @@
   </picture>
 </p>
 
-<!-- 400px cards: two per row on desktop, stacked at full size on mobile. -->
+<!-- Education + Interests: 400px cards, two per row on desktop, stacked on mobile. Music: full width. -->
 <p align="center">
   <img src="./assets/about/education.svg" width="400" alt="Education — Indira Gandhi Delhi Technical University for Women (IGDTUW). B.Tech in Electronics and Communication Engineering with specialization in Artificial Intelligence. Currently enrolled. Academic timeline 2026–2030; expected graduation 2030.">
   <img src="./assets/about/interests.svg" width="400" alt="Academic interests — Electronics &amp; Communication Engineering; Artificial Intelligence; Communication Systems. Technical skills, currently learning — Python; SQL; Data Structures.">
 </p>
 <p align="center">
-  <img src="./assets/about/music.svg" width="400" alt="Music &amp; Creative Pursuits — Keyboard: Trinity College London – Rock &amp; Pop Keyboard Examinations: Initial and Grade 1 Qualified. Guitar. Listening to music (leisure).">
-  <img src="./assets/about/sports.svg" width="400" alt="Sports &amp; Recreation — Running; lawn tennis.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/about/music-mobile.svg">
+    <img src="./assets/about/music.svg" width="804" alt="Creative Pursuits — Keyboard: Trinity College London – Rock &amp; Pop Keyboard Examinations: Initial and Grade 1 Qualified. Guitar. Listening to music (leisure): helps me calm down and reset; clears my head so I can think properly; keeps me focused and patient; lifts my mood on long days.">
+  </picture>
 </p>
 
 <p align="center">
