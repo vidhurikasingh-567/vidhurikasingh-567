@@ -58,10 +58,10 @@
 ## ✦ GitHub Activity
 
 <p align="center">
-  <img src="./assets/generated/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last 12 months">
+  <img src="https://raw.githubusercontent.com/vidhurikasingh-567/vidhurikasingh-567/output/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last 12 months">
 </p>
 <p align="center">
-  <img src="./assets/generated/stats.svg" width="100%" alt="GitHub activity statistics">
+  <img src="https://raw.githubusercontent.com/vidhurikasingh-567/vidhurikasingh-567/output/stats.svg" width="100%" alt="GitHub activity statistics">
 </p>
 
 <p align="center"><sub>
