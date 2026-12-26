@@ -85,7 +85,7 @@ I'm a beginner in competitive programming, would soon be practising problem-solv
   <a href="https://github.com/vidhurikasingh-567"><picture><source media="(max-width: 600px)" srcset="./assets/connect/github-mobile.svg"><img src="./assets/connect/github.svg" alt="GitHub — vidhurikasingh-567"></picture></a>
   <a href="https://www.linkedin.com/in/vidhurika-singh-768045424/"><picture><source media="(max-width: 600px)" srcset="./assets/connect/linkedin-mobile.svg"><img src="./assets/connect/linkedin.svg" alt="LinkedIn — Vidhurika Singh"></picture></a>
   <a href="https://leetcode.com/u/vidhurikasingh567/"><picture><source media="(max-width: 600px)" srcset="./assets/connect/leetcode-mobile.svg"><img src="./assets/connect/leetcode.svg" alt="LeetCode — vidhurikasingh567"></picture></a>
-  <a href="https://codeforces.com/profile/vidhurikasingh"><picture><source media="(max-width: 600px)" srcset="./assets/connect/codeforces-mobile.svg"><img src="./assets/connect/codeforces.svg" alt="Codeforces — vidhurikasingh"></picture></a>
+  <a href="https://codeforces.com/profile/strangerinparadise"><picture><source media="(max-width: 600px)" srcset="./assets/connect/codeforces-mobile.svg"><img src="./assets/connect/codeforces.svg" alt="Codeforces — strangerinparadise"></picture></a>
 </p>
 
 <br>
