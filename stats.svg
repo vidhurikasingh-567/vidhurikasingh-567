@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" role="img" aria-labelledby="vhs-t">
+  <title id="vhs-t">GitHub activity statistics</title>
+  <defs>
+    <linearGradient id="vhs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <radialGradient id="vhs-gl" cx="0.85" cy="0" r="0.8">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.35"/><stop offset="1" stop-color="#10070C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="860" height="320" rx="14" fill="url(#vhs-bg)"/>
+  <rect width="860" height="320" rx="14" fill="url(#vhs-gl)"/>
+  <rect x="0.5" y="0.5" width="859" height="319" rx="13.5" fill="none" stroke="#701A3D" stroke-opacity="0.6"/>
+  <text x="32" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3" fill="#C77B9B">GITHUB ACTIVITY</text>
+  <text x="32" y="68" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">At a glance</text>
+  <text x="828" y="38" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C77B9B" fill-opacity="0.75">updated 2027-01-02</text>
+
+  <rect x="32" y="88" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="46" y="122" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">52</text>
+  <text x="46" y="140" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Contributions · 12 mo</text>
+  <rect x="232" y="88" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="246" y="122" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">0</text>
+  <text x="246" y="140" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Current streak · days</text>
+  <rect x="432" y="88" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="446" y="122" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">7</text>
+  <text x="446" y="140" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Longest streak · days</text>
+  <rect x="632" y="88" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="646" y="122" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">48</text>
+  <text x="646" y="140" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Commits · 12 mo</text>
+  <rect x="32" y="162" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="46" y="196" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">0</text>
+  <text x="46" y="214" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Pull requests · 12 mo</text>
+  <rect x="232" y="162" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="246" y="196" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">0</text>
+  <text x="246" y="214" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Issues · 12 mo</text>
+  <rect x="432" y="162" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="446" y="196" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">3</text>
+  <text x="446" y="214" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Public repositories</text>
+  <rect x="632" y="162" width="188" height="62" rx="8" fill="#451126" fill-opacity="0.35" stroke="#701A3D" stroke-opacity="0.7"/>
+  <text x="646" y="196" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" fill="#F8F0F3">0</text>
+  <text x="646" y="214" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E5B5C7" fill-opacity="0.8">Stars earned</text>
+  <text x="32" y="254" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2" fill="#C77B9B">LANGUAGES · PUBLIC REPOSITORIES, BY CODE SIZE</text>
+  <clipPath id="vhs-clip"><rect x="32" y="266" width="796" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#vhs-clip)">
+    <rect x="32.0" y="266" width="634.2" height="8" fill="#E5B5C7"/>
+    <rect x="666.2" y="266" width="60.6" height="8" fill="#C77B9B"/>
+    <rect x="726.8" y="266" width="56.6" height="8" fill="#A3456C"/>
+    <rect x="783.4" y="266" width="43.4" height="8" fill="#701A3D"/>
+    <rect x="826.8" y="266" width="1.2" height="8" fill="#8E5A70"/>
+  </g>
+  <circle cx="36.0" cy="292" r="4" fill="#E5B5C7"/>
+  <text x="45.0" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#E5B5C7">JavaScript 79.7%</text>
+  <circle cx="173.2" cy="292" r="4" fill="#C77B9B"/>
+  <text x="182.2" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#E5B5C7">CSS 7.6%</text>
+  <circle cx="252.8" cy="292" r="4" fill="#A3456C"/>
+  <text x="261.8" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#E5B5C7">Python 7.1%</text>
+  <circle cx="354.0" cy="292" r="4" fill="#701A3D"/>
+  <text x="363.0" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#E5B5C7">HTML 5.5%</text>
+  <circle cx="440.8" cy="292" r="4" fill="#8E5A70"/>
+  <text x="449.8" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#E5B5C7">Java 0.1%</text>
+
+</svg>
